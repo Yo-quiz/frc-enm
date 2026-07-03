@@ -1,13 +1,13 @@
 const yoKaiList = [
-  { "name": "Gran Enma", "img": "Gran_Enma.png" },
-  { "name": "Enma Ancestral", "img": "Enma_Ancestral.png" },
-  { "name": "Gran Enma Iluminado", "img": "Gran_Enma_Iluminado.png" },
-  { "name": "Enma Solar", "img": "Enma_Solar.png" },
-  { "name": "Enma Infinito", "img": "Enma_Infinito.png" },
-  { "name": "Enma Umbrío", "img": "Enma_Umbrio.png" },
+  { "name": "Seigneur Enma", "img": "Gran_Enma.png" },
+  { "name": "Enma l'Ancien", "img": "Enma_Ancestral.png" },
+  { "name": "Segineur Enma 2.0", "img": "Gran_Enma_Iluminado.png" },
+  { "name": "Enma Solaire", "img": "Enma_Solar.png" },
+  { "name": "Enma Infini", "img": "Enma_Infinito.png" },
+  { "name": "Enma Funèbre", "img": "Enma_Umbrio.png" },
     { name: "Enma", img: "Enma.png" },
-    { name: "Enma Oscuro", aliases: ["Dark Enma", "Yami Enma"], img: "Enma_Oscuro.png" },
-    { name: "Lord Ananta", aliases: ["Lord Ananta", "Gran Ananta", "Jaou Kaira"], img: "Lord_Ananta.png" },
+    { name: "Enma Obscur", aliases: ["Dark Enma", "Yami Enma"], img: "Enma_Oscuro.png" },
+    { name: "Baron Ananta", aliases: ["Lord Ananta", "Baron Ananta", "Jaou Kaira"], img: "Lord_Ananta.png" },
     { name: "Enma Meiou Maka", img: "Enma_Meiou_Maka.png" },
     { name: "Enmanyan", aliases: ["Enmanyan", "Enma Neko'ou Matatabi"], img: "Enmanyan.png" },
     { name: "Enma Ryuuou Mizuchi", img: "Enma_Ryuuou_Mizuchi.png" },
@@ -135,9 +135,8 @@ function showCongratsImage() {
         setTimeout(() => finalPanel.remove(), 600);
     });
 
-    // Título
-    const title = document.createElement("h2");
-    title.textContent = `¡Enhorabuena! Has adivinado todos los Yo-kai en ${tiempoTotal}`;
+  const title = document.createElement("h2");
+    title.textContent = `Bravo ! Vous avez deviné tous les Yo-kai en ${tiempoTotal}`;
     title.style.marginTop = "40px";
     title.style.marginBottom = "30px";
     title.style.fontSize = "22px";
@@ -145,7 +144,7 @@ function showCongratsImage() {
     // Texto Twitter
     const followText = document.createElement("p");
     followText.innerHTML = `
-        Si te ha gustado, ¿por qué no seguirme en twitter?: 
+        Si cela vous a plu, pourquoi ne pas me suivre sur Twitter ?: 
         <a href="https://x.com/salty_baconV2" target="_blank" style="color:#4fc3ff; text-decoration:none;">
         @Salty_BaconV2
         </a>
